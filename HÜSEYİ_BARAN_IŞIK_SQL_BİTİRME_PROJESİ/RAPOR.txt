@@ -1,0 +1,44 @@
+**Bitirme Projesi – Online Alışveriş Platformu Veri Tabanı**
+
+**1. Amaç**
+Bu projede, gerçek bir e-ticaret sistemini (örneğin Trendyol, Hepsiburada gibi) temel alarak bir veri tabanı tasarladım. Amacım müşteri, ürün, sipariş, satıcı gibi verileri düzenli şekilde tutmak ve SQL sorguları ile yönetebilmekti.
+
+**2. Tasarım**
+Veri tabanında şu tabloları oluşturdum:
+
+* Musteri (id, ad, soyad, email, sehir, kayit_tarihi)
+* Urun (id, ad, fiyat, stok, kategori_id, satici_id)
+* Kategori (id, ad)
+* Satici (id, ad, adres)
+* Siparis (id, musteri_id, tarih, toplam_tutar, odeme_turu)
+* Siparis_Detay (id, siparis_id, urun_id, adet, fiyat)
+
+İlişkileri şöyle kurdum:
+
+* Bir müşteri birden fazla sipariş verebilir.
+* Bir sipariş birden fazla ürün içerebilir.
+* Her ürünün bir kategorisi ve satıcısı vardır.
+
+**3. Veri Ekleme ve Güncelleme**
+
+* Örnek müşteri, ürün ve sipariş kayıtları ekledim.
+* Sipariş verildiğinde stok güncelleme sorguları yazdım.
+* INSERT, UPDATE, DELETE ve TRUNCATE komutlarını kullandım.
+
+**4. Raporlama ve Sorgular**
+Projede farklı sorgular yazdım:
+
+* En çok sipariş veren 5 müşteri.
+* En çok satılan ürünler.
+* En yüksek cirosu olan satıcılar.
+* Şehirlere göre müşteri sayısı.
+* Kategori bazlı toplam satışlar.
+* Aylara göre sipariş sayısı.
+* Hiç satılmamış ürünler.
+* Hiç sipariş vermemiş müşteriler.
+
+**5. Karşılaşılan Zorluk**
+ER diyagramını nasıl yapacağımı başta bilemedim. Bu yüzden biraz araştırma yaptım ve çevrimiçi araçlar (örneğin Draw.io gibi) kullanarak diyagramı oluşturdum.
+
+**6. Sonuç**
+Bu proje sayesinde bir e-ticaret platformunun veri tabanı yapısını kurmayı, veri eklemeyi ve raporlama sorguları yazmayı öğrenmiş oldum. Hem temel SQL komutlarını hem de daha detaylı sorgulamaları uygulama fırsatı buldum.
