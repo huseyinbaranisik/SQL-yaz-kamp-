@@ -1,23 +1,39 @@
-# <p align="center">🗄️ SQL SUMMER CAMP PROJECTS</p>
-## <p align="center">Exercises and Capstone Project: Online Shopping Platform Database</p>
+<div align="center">
 
-<p align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Cabinet.png" width="110" alt="File Cabinet">
+
+# SQL Summer Camp Projects
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=2600&pause=700&color=CC2927&center=true&vCenter=true&width=600&lines=My%20SQL%20summer%20course%20work;Capstone%3A%20an%20e-commerce%20database;T-SQL%20%C2%B7%20SQL%20Server" alt="My SQL summer course work">
+
+<p>
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/T--SQL-0078D4?style=for-the-badge" />
 </p>
 
-<p align="center">
-  <a href="#-english"><b>🇬🇧 English</b></a> · <a href="#-türkçe"><b>🇹🇷 Türkçe</b></a>
-</p>
+<a href="#-english"><b>🇬🇧 English</b></a> · <a href="#-türkçe"><b>🇹🇷 Türkçe</b></a>
+
+</div>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="40" alt="Books"><br><b>Practice set</b><br><sub>10 queries</sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shopping%20Cart.png" width="40" alt="Shopping Cart"><br><b>E-commerce DB</b><br><sub>6 tables</sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" width="40" alt="Link"><br><b>ER diagram</b><br><sub>ER.pdf</sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="40" alt="Bar Chart"><br><b>Reports</b><br><sub>top customers & sellers</sub></td>
+  </tr>
+</table>
 
 ---
 
 ## 🇬🇧 English
 
-### 📝 About
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" width="26" align="center"> About
 My work from a SQL course I attended in the summer of 2025, written in T-SQL for Microsoft SQL Server.
 
-### 📁 Contents
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Folder.png" width="26" align="center"> Contents
 
 | File / Folder | Description |
 | :--- | :--- |
@@ -28,22 +44,22 @@ My work from a SQL course I attended in the summer of 2025, written in T-SQL for
 | ↳ `ER.pdf` | Entity–relationship diagram. |
 | ↳ `RAPOR.txt` | Project report (Turkish). |
 
-### 🧩 Capstone Highlights
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Puzzle%20Piece.png" width="26" align="center"> Capstone Highlights
 * **Relations:** a customer can place many orders; an order can contain many products; every product has a category and a seller.
 * **Data operations:** `INSERT`, `UPDATE`, `DELETE`, `TRUNCATE`, and stock updates when an order is placed.
 * **Reports:** top 5 customers by orders, best-selling products, sellers with the highest revenue, and more.
 
-### 🚀 Usage
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" align="center"> Usage
 Open the `.sql` files in SQL Server Management Studio (or Azure Data Studio) and run `tablolar.sql` first, then `sorgular.sql`.
 
 ---
 
 ## 🇹🇷 Türkçe
 
-### 📝 Hakkında
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Memo.png" width="26" align="center"> Hakkında
 2025 yazında katıldığım SQL kursu için hazırladığım çalışmalar ve bitirme projem. Microsoft SQL Server için T-SQL ile yazılmıştır.
 
-### 📁 İçerik
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Folder.png" width="26" align="center"> İçerik
 
 | Dosya / Klasör | Açıklama |
 | :--- | :--- |
@@ -54,10 +70,18 @@ Open the `.sql` files in SQL Server Management Studio (or Azure Data Studio) and
 | ↳ `ER.pdf` | Varlık–ilişki (ER) diyagramı. |
 | ↳ `RAPOR.txt` | Proje raporu. |
 
-### 🧩 Bitirme Projesinden Öne Çıkanlar
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Puzzle%20Piece.png" width="26" align="center"> Bitirme Projesinden Öne Çıkanlar
 * **İlişkiler:** bir müşteri birden fazla sipariş verebilir; bir sipariş birden fazla ürün içerebilir; her ürünün bir kategorisi ve satıcısı vardır.
 * **Veri işlemleri:** `INSERT`, `UPDATE`, `DELETE`, `TRUNCATE` ve sipariş verildiğinde stok güncelleme.
 * **Raporlar:** en çok sipariş veren 5 müşteri, en çok satılan ürünler, en yüksek cirolu satıcılar ve daha fazlası.
 
-### 🚀 Kullanım
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" align="center"> Kullanım
 `.sql` dosyalarını SQL Server Management Studio (veya Azure Data Studio) ile açın; önce `tablolar.sql`, ardından `sorgular.sql` dosyasını çalıştırın.
+
+
+<br>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Red%20Heart.png" width="22" align="center" alt="Red Heart">
+  <sub>Made by <a href="https://github.com/huseyinbaranisik">Hüseyin Baran Işık</a> · Animated emojis: <a href="https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis">Animated Fluent Emojis</a></sub>
+</div>
